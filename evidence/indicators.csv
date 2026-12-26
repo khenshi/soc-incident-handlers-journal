@@ -1,0 +1,5 @@
+entry,date,ioc_type,ioc_value,context,disposition
+1,2024-07-23,scenario,healthcare-ransomware,Phishing-led ransomware outage,Documented
+2,2024-07-25,tool-lab,wireshark-pcap,GUI packet capture analysis,Completed
+3,2024-07-25,tool-lab,tcpdump-cli,CLI packet capture analysis,Completed
+4,2024-07-27,sha256,54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b,Financial services IDS email alert,Malicious (lab note)
